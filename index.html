@@ -562,7 +562,7 @@ footer{font-size:14px}
 <section class="sec" id="dialoge"><div class="wrap reveal">
   <div class="snum">06 / AM TELEFON</div>
   <h2>Три <em>звонка</em></h2>
-  <p class="lead">Деловой, бытовой и тот, где у тебя садится телефон. Жми на реплику — покажет перевод.</p>
+  <p class="lead">Деловой звонок, звонок с севшей батареей и переписка. Жми на реплику — покажет перевод.</p>
   <div id="chatHost"></div>
 </div></section>
 
@@ -662,7 +662,7 @@ const $=(s,r)=>(r||document).querySelector(s), $$=(s,r)=>Array.from((r||document
      note:'<b>ausschalten</b> → Ich <b>schalte</b> das Handy <b>aus</b>. Противоположное — <b>einschalten</b>.'},
     {inf:['zurück','rufen'],stem:'rufe',pre:'zurück',rest:['Ich','dich','später'],ru:'Я перезвоню тебе позже.',
      note:'<b>zurückrufen</b> → Ich <b>rufe</b> dich später <b>zurück</b>. Самая нужная фраза в рабочем звонке.'},
-    {inf:['auf','legen'],stem:'legt',pre:'auf',rest:['Er','einfach'],ru:'Он просто положил трубку.',
+    {inf:['auf','legen'],stem:'legt',pre:'auf',rest:['Er','einfach'],ru:'Он просто кладёт трубку.',
      note:'<b>auflegen</b> → Er <b>legt</b> einfach <b>auf</b>. Perfekt: <b>aufgelegt</b>.'}
   ];
   let cur=0, sent=false;
@@ -804,10 +804,10 @@ const $=(s,r)=>(r||document).querySelector(s), $$=(s,r)=>Array.from((r||document
       ['a','Firma Weber, Schmidt am Apparat.','Фирма Вебер, Шмидт у телефона.'],
       ['b','Guten Tag, hier ist Dan Gribow. Kann ich bitte mit Frau Wagner sprechen?','Здравствуйте, это Дэн Грибов. Можно госпожу Вагнер?'],
       ['a','Einen Moment bitte, ich verbinde… Sie ist leider gerade nicht da.','Минуту, соединяю… К сожалению, её сейчас нет.'],
-      ['b','Kann ich etwas ausrichten?','Что-нибудь передать?'],
-      ['a','Ja, sagen Sie ihr bitte, ich rufe morgen zurück.','Да, передайте, что я перезвоню завтра.'],
-      ['b','Mache ich. Auf Wiederhören!','Передам. До свидания!']]},
-    {ic:'<svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 14v-4"/><path d="M6 14v-4"/><rect x="2" y="6" width="16" height="12" rx="2"/></svg>',ti:'Садится телефон',su:'три фразы, которые спасают',l:[
+      ['a','Kann ich etwas ausrichten?','Что-нибудь передать?'],
+      ['b','Ja, sagen Sie ihr bitte, ich rufe morgen zurück.','Да, передайте, что я перезвоню завтра.'],
+      ['a','Mache ich. Auf Wiederhören!','Передам. До свидания!']]},
+    {ic:'<svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 14v-4"/><path d="M6 14v-4"/><rect x="2" y="6" width="16" height="12" rx="2"/></svg>',ti:'Садится телефон',su:'несколько фраз, которые спасают',l:[
       ['a','Hallo? Ich höre dich schlecht.','Алло? Я тебя плохо слышу.'],
       ['b','Ich habe fast kein Netz. Und mein Akku ist gleich leer.','У меня почти нет сети. И аккумулятор вот-вот сядет.'],
       ['a','Hast du kein Ladekabel dabei?','У тебя нет с собой зарядки?'],
